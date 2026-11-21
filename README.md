@@ -1,5 +1,7 @@
 # Duplicate Invoice Detector
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Paste a CSV (or send an invoice list) of invoices — number, date, amount, party. Flags exact duplicates (same invoice number) and near-duplicates (same party + amount + date, different number), and exports the flagged list.
 
 ## Run
